@@ -4,7 +4,7 @@ cask "spatiality" do
 
   url "https://github.com/sushanshakya77/spatiality/releases/download/v#{version}/Spatiality.dmg"
   name "spatiality."
-  desc "Spatial audio with head tracking for music and video apps"
+  desc "Spatial audio for Spotify and other apps that play in plain stereo"
   homepage "https://github.com/sushanshakya77/spatiality"
 
   livecheck do
