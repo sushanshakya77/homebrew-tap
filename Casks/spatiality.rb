@@ -1,6 +1,6 @@
 cask "spatiality" do
-  version "1.0.0"
-  sha256 "2a7f0f3a02b1c3a12301faa123e7b1dcc3d4e05b40470f5db41ee63795ff5ee0"
+  version "1.0.1"
+  sha256 "3e8b26b29906970a2a54bb363bcdb5a61d1a1ee651877298c9c9a26f06ef89f5"
 
   url "https://github.com/sushanshakya77/spatiality/releases/download/v#{version}/Spatiality.dmg"
   name "spatiality."
